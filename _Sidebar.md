@@ -8,6 +8,6 @@
 <details>
 <summary>아키텍처</summary>
  <ul>
-    <li>[[FE|FE-프로젝트-구조]]</li>
+    <li>[[CICD 파이프라인]]</li>
  </ul>
 </details>
