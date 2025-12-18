@@ -1,10 +1,62 @@
-## 🏡 HOME 
+## HOME 🏡 
 <ul>
   <li><a href="https://github.com/boostcampwm2025/web27-boostcamp/wiki#%ED%8C%80-wiki"> 팀 WIKI</a> </li>
   <li><a href="https://github.com/boostcampwm2025/web27-boostcamp/wiki/%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95-%EA%B3%84%ED%9A%8D%ED%91%9C">주간 일정 계획</a> </li>
 </ul>
 
-## 📖 DOCS
+## 팀빌딩 🛠️
+
+<details>
+<summary>그라운드 룰</summary>
+ <ul>
+ </ul>
+</details>
+
+
+## 회의록 📖
+<details>
+<summary>데일리 스크럼</summary>
+  <details>
+    <summary>1주차</summary>
+      <ul>
+     </ul>
+  </details>
+  <details>
+    <summary>2주차</summary>
+      <ul>
+     </ul>
+  </details>
+  <details>
+    <summary>3주차</summary>
+      <ul>
+     </ul>
+  </details>
+  <details>
+    <summary>4주차</summary>
+  </details>
+  <details>
+    <summary>5주차</summary>
+  </details>
+  <details>
+    <summary>6주차</summary>
+  </details>
+</details>
+<details>
+
+<summary>주간 데모</summary>
+    <ul>
+    </ul
+</details>
+</details>
+
+## 주간 회고 📖
+<details>
+<summary>주간 회고</summary>
+  <ul>
+  </ul>
+</details>
+
+## DOCS 📖
 <details>
 <summary>아키텍처</summary>
  <ul>
