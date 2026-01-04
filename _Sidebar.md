@@ -67,6 +67,6 @@
 <details>
 <summary>아키텍처</summary>
  <ul>
-    <li>[[CICD 파이프라인]]</li>
+    <li>[[DOCS) CICD 파이프라인]]</li>
  </ul>
 </details>
