@@ -44,7 +44,7 @@
 
 <summary>주간 데모</summary>
     <ul>
-      <li><a href="">1주차</a> </li>
+      <li><a href="https://github.com/boostcampwm2025/web27-BoostAD/wiki/1%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EB%AA%A8">1주차</a> </li>
       <li><a href="">2주차</a> </li>
     </ul>
 </details>
