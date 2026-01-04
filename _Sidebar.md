@@ -6,9 +6,9 @@
 
 ## 팀 룰 🛠️
 <ul>
-  <li><a href="https://github.com/boostcampwm2025/web27-BoostAD/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a> </li>
- <li><a href="https://github.com/boostcampwm2025/web27-BoostAD/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98">Git 컨벤션</a> </li>
- <li><a href="https://github.com/boostcampwm2025/web27-BoostAD/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98">코드 컨벤션</a> </li>
+  <li>[[그라운드 룰]]</li>
+  <li>[[Git 컨벤션]]</li>
+  <li>[[코드 컨벤션]]</li>
 </ul>
 
 
@@ -18,17 +18,17 @@
   <details>
     <summary>1주차</summary>
       <ul>
-        <li><a href="https://github.com/boostcampwm2025/web27-BoostAD/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)-Week1-2%EC%9D%BC%EC%B0%A8">Week1 2일차</a> </li>
-        <li><a href="https://github.com/boostcampwm2025/web27-BoostAD/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)-Week1-3%EC%9D%BC%EC%B0%A8">Week1 3일차</a> </li>
-        <li><a href="https://github.com/boostcampwm2025/web27-BoostAD/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)-Week1-4%EC%9D%BC%EC%B0%A8">Week1 4일차</a> </li>
+        <li>[[회의록) Week1 2일차]]</li>
+        <li>[[회의록) Week1 3일차]]</li>
+        <li>[[회의록) Week1 4일차]]</li>
      </ul>
   </details>
   <details>
     <summary>2주차</summary>
       <ul>
-        <li><a href="">Week2 1일차</a> </li>
-        <li><a href="">Week2 2일차</a> </li>
-        <li><a href="">Week2 3일차</a> </li>
+        <li>[[회의록) Week2 1일차]]</li>
+        <li>[[회의록) Week2 2일차]]</li>
+        <li>[[회의록) Week2 3일차]]</li>
      </ul>
   </details>
   <details>
@@ -50,8 +50,8 @@
 
 <summary>주간 데모</summary>
     <ul>
-      <li><a href="https://github.com/boostcampwm2025/web27-BoostAD/wiki/%EB%8D%B0%EB%AA%A8)-1%EC%A3%BC%EC%B0%A8">1주차</a> </li>
-      <li><a href="https://github.com/boostcampwm2025/web27-BoostAD/wiki/%EB%8D%B0%EB%AA%A8)-2%EC%A3%BC%EC%B0%A8">2주차</a> </li>
+      <li>[[데모) 1주차]]</li>
+      <li>[[데모) 2주차]]</li>
     </ul>
 </details>
 </details>
