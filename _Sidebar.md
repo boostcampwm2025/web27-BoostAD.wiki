@@ -4,13 +4,10 @@
   <li><a href="https://github.com/boostcampwm2025/web27-boostcamp/wiki/%EC%A3%BC%EA%B0%84-%EC%9D%BC%EC%A0%95-%EA%B3%84%ED%9A%8D%ED%91%9C">주간 일정 계획</a> </li>
 </ul>
 
-## 팀빌딩 🛠️
-
-<details>
-<summary>그라운드 룰</summary>
- <ul>
- </ul>
-</details>
+## 팀 룰 🛠️
+<ul>
+  <li><a href="https://github.com/boostcampwm2025/web27-BoostAD/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 룰</a> </li>
+</ul>
 
 
 ## 회의록 📖
