@@ -18,11 +18,17 @@
   <details>
     <summary>1주차</summary>
       <ul>
+        <li><a href="https://github.com/boostcampwm2025/web27-BoostAD/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)-Week1-2%EC%9D%BC%EC%B0%A8">Week1 2일차</a> </li>
+        <li><a href="">Week1 3일차</a> </li>
+        <li><a href="">Week1 4일차</a> </li>
      </ul>
   </details>
   <details>
     <summary>2주차</summary>
       <ul>
+        <li><a href="">Week2 1일차</a> </li>
+        <li><a href="">Week2 2일차</a> </li>
+        <li><a href="">Week2 3일차</a> </li>
      </ul>
   </details>
   <details>
