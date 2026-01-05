@@ -18,19 +18,19 @@
 
 ### 논의 및 결정 사항
 💡**어제 한 일 공유**
-> :tomas: `Tomas` - 프로젝트 사용법 강의
+> `Tomas` - 프로젝트 사용법 강의
 > 
 - GitHub 프로젝트 이슈 관리 시스템 세팅 완료
 - 마일스톤, 칸반보드, 로드맵, 우선순위 테이블 구성
 - 서브 이슈 도입 제안 및 설명
 
-> :jerry: `Jerry` - 라벨 및 브랜치 설정
+> `Jerry` - 라벨 및 브랜치 설정
 > 
 - 라벨 임의로 설정 완료
 - 브랜치 approve 정책 초안 작성 (main, develop)
 - 추가 필요 시 팀원들이 자유롭게 추가 가능
 
-> :huni: `Huni` - 프로젝트 초기 세팅
+> `Huni` - 프로젝트 초기 세팅
 > 
 - 프로젝트 세팅 npm으로 완료
 - Lint, Format 설정 완료
@@ -78,19 +78,19 @@
 
 ### **오늘 각자 할 일**
 
-> :ash: `Ash`
+> `Ash`
 > 
 - 배포, CI/CD
 
-> :jerry: `Jerry`
+> `Jerry`
 > 
 - C — Redirect/UTM/Log 슬라이스: "즉시 리디렉션 + 로그 조회 단독 데모” + 전체 페이지 레이아웃
 
-> :huni:`Huni`
+> `Huni`
 > 
 - A — Post(콘텐츠) 슬라이스: "Mock Blog Post 페이지 단독 데모”
 
-> :tomas: `Tomas`
+> `Tomas`
 > 
 - B — Decision(선정 로직) 슬라이스 및 Debug 슬라이스: "선정 API + 선정 결과 페이지 단독 데모" 및 "디버그 패널 단독 데모”
 
