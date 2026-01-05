@@ -29,6 +29,7 @@
         <li>[[회의록) Week2 1일차]]</li>
         <li>[[회의록) Week2 2일차]]</li>
         <li>[[회의록) Week2 3일차]]</li>
+        <li>[[회의록) Week2 4일차]]</li>
      </ul>
   </details>
   <details>
