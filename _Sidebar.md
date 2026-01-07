@@ -74,6 +74,6 @@
 <details>
 <summary>ML 모델</summary>
  <ul>
-    <li>[[Xenova-all-MiniLM-L6-v2 가이드]]</li>
+    <li><a href="https://github.com/boostcampwm2025/web27-BoostAD/wiki/Xenova%E2%80%90all%E2%80%90MiniLM%E2%80%90L6%E2%80%90v2-%EA%B0%80%EC%9D%B4%EB%93%9C">Xenova‐all‐MiniLM‐L6‐v2 가이드</a></li>
  </ul>
 </details>
