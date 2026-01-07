@@ -71,3 +71,9 @@
     <li>[[CICD 파이프라인]]</li>
  </ul>
 </details>
+<details>
+<summary>ML 모델</summary>
+ <ul>
+    <li>[[Xenova-all-MiniLM-L6-v2 가이드]]</li>
+ </ul>
+</details>
