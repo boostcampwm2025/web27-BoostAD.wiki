@@ -85,8 +85,6 @@ graph TB
 ```
 ## CI/CD (GitHub Actions / NCP)
 
-<img width="1892" height="2146" alt="boostad_cicd" src="https://github.com/user-attachments/assets/bc579935-e505-485e-bbe7-59907cee3b48" />
-
 
 ### 목차
 
