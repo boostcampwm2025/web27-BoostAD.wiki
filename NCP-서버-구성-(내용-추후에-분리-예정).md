@@ -1,5 +1,12 @@
 # Naver Cloud Platform Natgateway적용 네트워크 아키텍처
 
+## SSH 터널링
+
+```
+ssh -L 3306:<db-server-private-ip>:3306 <user>@<was-server-public-ip>
+```
+해당 ssh터널링으로 클라우드 DB와 연결하면 로컬에서도 DBMS로 접속 및, 로컬에서 동일한 환경에서 DB 커넥션 가능
+
 ## 1. NAT Gateway 구성
 
 ### 기본 정보
@@ -102,20 +109,3 @@
 | 6380 | TCP | VPC 내부 IP만 | Redis 보조 포트 |
 
 ---
-
-## 4. Natgateway 네트워크 아키텍처 요약
-
-```
-인터넷
-    ↕
-NAT Gateway (10.0.1.6)
-    ↕
-Private Subnet (10.0.3.0/24)
-    ├─ boostad-db (MySQL)
-    └─ boostad-redis (Redis)
-```
-
-**트래픽 흐름**:
-1. **Outbound**: Private 인스턴스 → Route Table → NAT Gateway → 인터넷
-2. **Inbound**: Private 인스턴스는 외부에서 직접 접근 불가 (VPC 내부 통신만 가능)
-3. **VPC 내부**: LOCAL 라우팅으로 직접 통신
