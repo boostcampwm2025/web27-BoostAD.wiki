@@ -35,10 +35,21 @@
   <details>
     <summary>3주차</summary>
       <ul>
+        <li>[[회의록) Week3 1일차]]</li>
+        <li>[[회의록) Week3 2일차]]</li>
+        <li>[[회의록) Week3 3일차]]</li>
+        <li>[[회의록) Week3 4일차]]</li>
+        <li>[[회의록) Week3 5일차]]</li>
      </ul>
   </details>
   <details>
     <summary>4주차</summary>
+      <ul>
+        <li>[[회의록) Week4 1일차]]</li>
+        <li>[[회의록) Week4 2일차]]</li>
+        <li>[[회의록) Week4 3일차]]</li>
+        <li>[[회의록) Week4 4일차]]</li>
+     </ul>
   </details>
   <details>
     <summary>5주차</summary>
