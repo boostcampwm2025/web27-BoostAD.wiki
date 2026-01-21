@@ -53,6 +53,10 @@
   </details>
   <details>
     <summary>5주차</summary>
+      <ul>
+        <li>[[회의록) Week5 1일차]]</li>
+        <li>[[회의록) Week4 2일차]]</li>
+     </ul>
   </details>
   <details>
     <summary>6주차</summary>
