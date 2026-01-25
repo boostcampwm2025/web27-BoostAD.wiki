@@ -57,6 +57,7 @@
         <li>[[회의록) Week5 1일차]]</li>
         <li>[[회의록) Week5 2일차]]</li>
         <li>[[회의록) Week5 3일차]]</li>
+        <li>[[회의록) Week5 4일차]]</li>
         <li>[[회의록) Week5 5일차]]</li>
      </ul>
   </details>
