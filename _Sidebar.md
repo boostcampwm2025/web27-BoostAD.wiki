@@ -97,7 +97,7 @@
  </ul>
 </details>
 <details>
-<summary>의사 결정 및 문제 해결 과정</summary>
+<summary>의사 결정 및 문제 해결</summary>
  <ul>
     <li>[[어뷰징 방지 적용]]</li>
  </ul>
