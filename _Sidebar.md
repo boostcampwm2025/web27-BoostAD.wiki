@@ -63,6 +63,9 @@
   </details>
   <details>
     <summary>6주차</summary>
+      <ul>
+        <li>[[회의록) Week6 1일차]]</li>
+     </ul>
   </details>
 </details>
 <details>
