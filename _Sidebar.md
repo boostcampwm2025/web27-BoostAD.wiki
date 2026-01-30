@@ -66,6 +66,8 @@
       <ul>
         <li>[[회의록) Week6 1일차]]</li>
         <li>[[회의록) Week6 2일차]]</li>
+        <li>[[회의록) Week6 3일차]]</li>
+        <li>[[회의록) Week6 4일차]]</li>
      </ul>
   </details>
 </details>
