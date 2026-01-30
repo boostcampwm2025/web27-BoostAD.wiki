@@ -92,7 +92,7 @@
 <details>
 <summary>기획</summary>
  <ul>
-    <li></li>
+    <li>프로젝트 선정 및 기획</li>
  </ul>
 </details>
 <details>
