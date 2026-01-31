@@ -1490,12 +1490,12 @@ async saveClickLog(dto: CreateClickLogDto): Promise<number | null> {
 
   
 
-**Redis:**
+**Redis:** (일단 구상만)
 
 - [ ] `rollback:view:{viewId}` 키 설계
 
 
-### Phase 5: TTL 백업 (Failsafe) 
+### Phase 5: TTL 백업 (Failsafe) (일단 구상만)
 
 - [ ] `CacheRepository.setRollbackBackup(viewId, info)` 메서드 추가
 
@@ -1507,7 +1507,7 @@ async saveClickLog(dto: CreateClickLogDto): Promise<number | null> {
 
   
 
-### Phase 6: 안정성 강화 
+### Phase 6: 안정성 강화  
 
   
 
