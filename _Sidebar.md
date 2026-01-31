@@ -101,6 +101,7 @@
  <ul>
     <li><a href="https://github.com/boostcampwm2025/web27-BoostAD/wiki/NCP-%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%84%B1-(%EB%82%B4%EC%9A%A9-%EC%B6%94%ED%9B%84%EC%97%90-%EB%B6%84%EB%A6%AC-%EC%98%88%EC%A0%95)">NCP 아키텍처</a></li>
     <li>[[CICD 파이프라인]]</li>
+    <li>[[비딩 지출 흐름 아키텍처]]</li>
  </ul>
 </details>
 <details>
