@@ -93,7 +93,7 @@
 <summary>기획</summary>
  <ul>
     <li>[[프로젝트 선정 및 기획]]</li>
-    <li>[[시니어 리뷰 보고서]]</li>
+    <li>[[시니어 리뷰 피드백 보고서]]</li>
  </ul>
 </details>
 <details>
