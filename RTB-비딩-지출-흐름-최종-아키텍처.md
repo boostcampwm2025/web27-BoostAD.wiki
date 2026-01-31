@@ -1,5 +1,3 @@
-# RTB 비딩 지출(Spent) 흐름 최종 아키텍처
-
 ## 📋 문서 개요
 
 **목적**: BoostAD 프로젝트의 RTB 실시간 입찰 시스템에서 돈(dailySpent/totalSpent)의 흐름 설계  
