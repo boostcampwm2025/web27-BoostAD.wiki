@@ -103,6 +103,7 @@
     <li>[[CICD 파이프라인]]</li>
     <li>[[Redis 캐싱 전략 최종 아키텍처]]</li>
     <li>[[RTB 비딩 지출 흐름 최종 아키텍처]]</li>
+    <li>[[HTTPS 및 CloudFlare 적용 아키텍처]]</li>
  </ul>
 </details>
 <details>
