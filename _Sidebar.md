@@ -119,4 +119,5 @@
     <li>[[Toast 알림 시스템 설계 및 구현]]</li>
     <li>[[Lazy Loading, Skeleton UI 적용]]</li>
     <li>[[SEO 메타태그 최적화]]</li>
+    <li>[[SDK 설계 및 가이드]]</li>
 </ul>
