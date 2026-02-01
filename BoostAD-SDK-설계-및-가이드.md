@@ -1,4 +1,3 @@
-# BoostAD SDK 설계 및 가이드
 
 > **개발자 맞춤형 광고를 외부 블로그에 삽입하는 JavaScript SDK**
 >
