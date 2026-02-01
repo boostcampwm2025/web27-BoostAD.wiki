@@ -74,8 +74,12 @@
 <details>
 <summary>주간 데모</summary>
     <ul>
-      <li>[[데모) 1주차]]</li>
-      <li>[[데모) 2주차]]</li>
+      <li><a href="https://docs.google.com/presentation/d/1soWBEmENv_nauJe-MJWku_akFqyaLBnFlud1vl1Bh68/edit?slide=id.p1#slide=id.p1">1주차 데모 자료</a></li>
+      <li><a href="https://hammerhead-knuckle-22a.notion.site/2-2ce1dbafa86880168019c2a6b99e88a2">2주차 데모 자료</a></li>
+      <li><a href="https://docs.google.com/presentation/d/1wgiWxIrxpGswLx6Z3whYlQ6N-cme8EUNAINplmZ1b28/edit?slide=id.p1#slide=id.p1">3주차 데모 자료</a></li>
+      <li><a href="https://docs.google.com/presentation/d/1mmtfKMuJop8sVgAEAV6RH_MHdkSJIeUq/edit?slide=id.p1#slide=id.p1">4주차 데모 자료</a></li>
+      <li><a href="https://docs.google.com/presentation/d/1SotVu7c3a9JdrkwOS_K2oXz7OLGc0P9h/edit?slide=id.p1#slide=id.p1">5주차 데모 자료</a></li>
+      <li><a href="https://docs.google.com/presentation/d/1knKy3QB3wKF0-TUr4FaAkrPbRDdhVxiT/edit?slide=id.p1&pli=1#slide=id.p1">6주차 데모 자료</a></li>
     </ul>
 </details>
 
