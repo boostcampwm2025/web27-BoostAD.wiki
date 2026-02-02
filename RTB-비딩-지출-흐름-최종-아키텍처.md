@@ -584,11 +584,11 @@ sequenceDiagram
 
   
 
-    Note over Redis, DB: 🎯 Cron 기반 주기적 동기화 (예: 1분마다)
+    Note over Redis, DB: 🎯 Cron 기반 주기적 동기화 (예: X분마다)
 
   
 
-    loop 매 1분마다
+    loop 매 X분마다
 
         Cron->>Redis: SCAN campaign:* (모든 캠페인 조회)
 
@@ -1521,7 +1521,7 @@ async saveClickLog(dto: CreateClickLogDto): Promise<number | null> {
 
 ### Phase 7: DB 동기화 (일단 구상만)
 
-- [ ] Cron Job 구현 (1분 주기 동기화)
+- [ ] Cron Job 구현 (x분 주기 동기화)
 
 - [ ] `CampaignRepository.bulkUpdateSpent()` 메서드 추가
 
