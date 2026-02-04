@@ -70,6 +70,15 @@
         <li>[[회의록) Week6 4일차]]</li>
       </ul>
   </details>
+  <details>
+    <summary>7주차</summary>
+      <ul>
+        <li>[[회의록) Week7 1일차]]</li>
+        <li>[[회의록) Week7 2일차]]</li>
+        <li>[[회의록) Week7 3일차]]</li>
+        <li>[[회의록) Week7 4일차]]</li>
+      </ul>
+  </details>
 </details>
 <details>
 <summary>주간 데모</summary>
