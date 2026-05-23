@@ -165,9 +165,9 @@ sequenceDiagram
 
 
 ___
-## 아키텍처 (초안)
+## 아키텍처
 
-<img width="981" height="741" alt="Curent_architecture drawio (2)" src="https://github.com/user-attachments/assets/522e35b1-1c05-4e79-b818-008192db2e5e" />
+<img width="1491" height="931" alt="Curent_architecture drawio" src="https://github.com/user-attachments/assets/d225e964-a3c9-4fc7-8295-1e14d7ed016f" />
 
 
 
