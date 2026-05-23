@@ -167,8 +167,7 @@ sequenceDiagram
 ___
 ## 아키텍처
 
-<img width="1491" height="931" alt="Curent_architecture drawio" src="https://github.com/user-attachments/assets/d225e964-a3c9-4fc7-8295-1e14d7ed016f" />
-
+<img width="1491" height="931" alt="Curent_architecture drawio (1)" src="https://github.com/user-attachments/assets/ba73a1c0-c228-4825-ba11-69093d382683" />
 
 
 <br/>
