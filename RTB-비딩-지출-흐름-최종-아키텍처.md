@@ -37,6 +37,24 @@ DECREMENT는 대칭으로 음수 방지 가드를 포함한다. (경계값은 `>
 
 ## 3. 전체 시퀀스
 
+### 플로우 차트
+
+```mermaid
+flowchart LR
+    A[비딩 요청] --> B{예산 검증}
+    B -->|초과| C[참여 불가]
+    B -->|통과| D[선제 증가<br/>Redis += cpc]
+    D --> E{비딩 결과}
+    E -->|패배| F[롤백<br/>Redis -= cpc]
+    E -->|승리| G[노출 + ViewLog]
+    G --> H{사용자 행동}
+    H -->|클릭| I[과금 확정<br/>DB Write-Through]
+    H -->|이탈/TTL 만료| J[롤백<br/>Redis -= cpc]
+    I -.->|자정 Cron| K[(DB 정산<br/>ClickLog 기준)]
+```
+
+### 시퀀스
+
 ```mermaid
 sequenceDiagram
     participant SDK
