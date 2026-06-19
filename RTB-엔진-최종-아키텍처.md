@@ -1,4 +1,4 @@
-# RTB 엔진 최종 아키텍처
+# RTB 엔진 아키텍처 최종
 
 > 현재 운영 중인 RTB Decision 엔진의 파이프라인 구조를 설명한다. ML 모델 선정 과정(Word2Vec vs BERT)과 단일→태그별 임베딩 전환 배경은 [ADR: ML 모델 선정](#)을 참고.
 
@@ -38,10 +38,14 @@ flowchart LR
 
 캠페인의 각 태그를 미리 임베딩해 Redis에 저장해두고(`embeddingTags`), 비딩 시점에는 ML 호출 없이 Redis에서 꺼내 요청 맥락과 코사인 유사도를 계산한다.
 
-```
-요청 태그 임베딩 (1회 계산)
-  × 캠페인별 태그 임베딩 (Redis에서 조회)
-  → 태그 간 유사도 행렬 → 집계 점수
+```mermaid
+flowchart LR
+    REQ[광고 요청<br/>postUrl·태그·isHighIntent] --> EMB[요청 임베딩 1회 생성]
+    EMB --> SIM[캠페인별 태그 임베딩과<br/>코사인 유사도]
+    SIM --> M[Matcher<br/>임계값 이상 후보]
+    M --> SC[Scorer<br/>CPC×0.3 + 유사도×0.7]
+    SC --> SEL[Selector<br/>최고 점수 선정]
+    SEL --> WIN[winner 캠페인]
 ```
 
 정규화된 벡터를 쓰므로 코사인 유사도를 내적만으로 계산한다. 모델 미준비 등 캐시 미스 시에는 fallback으로 ML을 직접 호출하고 로그를 남긴다.
