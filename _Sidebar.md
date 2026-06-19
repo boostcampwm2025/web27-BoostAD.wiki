@@ -131,5 +131,10 @@
     <li>[[Toast 알림 시스템 설계 및 구현]]</li>
     <li>[[Lazy Loading, Skeleton UI 적용]]</li>
     <li>[[SEO 메타태그 최적화]]</li>
+    <li>[[ML 모델 선정]]</li>
+    <li>[[클라우드 인프라 보안 경계 결정]]</li>
+    <li>[[Redis 캐싱 아키텍처 진화 (v1 → v4)]]</li>
+    <li>[[비딩 지출 흐름 — 선제적 차감 결정]]</li>
+    <li>[[Redis↔DB 정합성 전략]]</li>
     <li>[[BullMQ로 Redis 큐 구현 및 개선]]</li>
 </ul>
