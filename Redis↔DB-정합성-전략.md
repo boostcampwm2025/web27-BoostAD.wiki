@@ -52,9 +52,28 @@ RTB hot path(비딩·노출·클릭)는 Redis를 우선 읽고 쓴다. 그래야
 6. 고아 이미지 정리 (프로덕션만)
 ```
 
+```mermaid
+flowchart LR
+    Cron[자정 Cron] --> Lock[정산 대상 캠페인<br/>ACTIVE → PAUSED 잠금]
+    Lock --> S1[1 · 종료 캠페인 → ENDED]
+    S1 --> S2[2 · 예산 소진 → PAUSED]
+    S2 --> S3[3 · ClickLog 기반 정산]
+    S3 --> S4[4 · 일일 예산 리셋]
+    S4 --> S5[5 · 시작일 도래 → ACTIVE]
+    S5 --> Unlock[정산 후 상태 복원]
+```
+
 ### 4.3 매시 정합성 보정 Cron
 
 자정까지 기다리지 않고, 매시 정각에 그날 ClickLog를 재집계해 차이를 보정한다. 미세 차이(1~2 클릭)는 무시하고, 임계(예: 100원 초과 차이)만 보정해 불필요한 쓰기를 줄인다.
+
+```mermaid
+flowchart LR
+    Cron[매시 정각 Cron] --> Agg[그날 ClickLog 재집계]
+    Agg --> Cmp{Redis vs 재집계<br/>차이 비교}
+    Cmp -->|미세 차이<br/>1~2 클릭| Skip[무시]
+    Cmp -->|임계 초과<br/>100원 초과| Fix[Redis/DB 보정]
+```
 
 ### 4.4 Batch Lock/Unlock
 
@@ -76,29 +95,6 @@ flowchart TD
 
     Midnight[자정] --> DailyCron[자정 5단계 동기화]
     DailyCron --> Confirm[하루치 정합성 확정 + 예산 리셋]
-```
-
-### 매시 동기화 전략
-
-```mermaid
-flowchart TD
-    Cron[매시 정각 Cron] --> Agg[그날 ClickLog 재집계]
-    Agg --> Cmp{Redis vs 재집계<br/>차이 비교}
-    Cmp -->|미세 차이<br/>1~2 클릭| Skip[무시]
-    Cmp -->|임계 초과<br/>100원 초과| Fix[Redis/DB 보정]
-```
-
-### 자정 5단계 동기화 전략
-
-```mermaid
-flowchart TD
-    Cron[자정 Cron] --> Lock[정산 대상 캠페인<br/>ACTIVE → PAUSED 잠금]
-    Lock --> S1[1 · 종료 캠페인 → ENDED]
-    S1 --> S2[2 · 예산 소진 → PAUSED]
-    S2 --> S3[3 · ClickLog 기반 정산]
-    S3 --> S4[4 · 일일 예산 리셋]
-    S4 --> S5[5 · 시작일 도래 → ACTIVE]
-    S5 --> Unlock[정산 후 상태 복원]
 ```
 
 ---
