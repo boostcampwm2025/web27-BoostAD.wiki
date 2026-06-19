@@ -76,7 +76,30 @@ finalScore = (CPC × 0.3) + (유사도 × 100 × 0.7)
 
 ---
 
-## 7. 트러블슈팅
+## 7. 핵심 결정 — 임베딩을 hot path에서 빼다
+
+매 비딩마다 ML 추론을 돌리면 응답 시간이 수초에 달했다. 그래서 **캠페인 임베딩은 미리 만들어 Redis에 저장(Worker)**하고, **비딩 시점에는 조회만(API)** 하도록 분리했다. 이 결정이 응답 시간을 수초에서 sub-second로 줄인 핵심이다.
+
+```mermaid
+flowchart TD
+    subgraph Pre["사전 계산 (Worker)"]
+        C[캠페인 생성·태그 변경] --> Q[BullMQ 큐]
+        Q --> W[Worker: 태그별 임베딩 생성]
+        W --> R[(Redis<br/>embeddingTags)]
+    end
+    subgraph Hot["비딩 hot path (API)"]
+        REQ[광고 요청] --> RD[Redis에서<br/>임베딩 조회]
+        R -.미리 저장.-> RD
+        RD --> COS[코사인 유사도 계산]
+        COS -->|캐시 미스| FB[fallback: ML 직접 호출]
+    end
+```
+
+비딩 경로에서 ML 추론을 제거하고 Redis 조회로 대체한 것이라, 개선의 핵심은 "MySQL→Redis 치환"이 아니라 "hot path에서 동기 ML 추론을 빼고 사전 계산으로 옮긴 것"이다. (큐·Worker 분리 상세는 [ADR: Redis 캐싱 진화](#), [BullMQ로 Redis 큐 구현 및 개선](#) 참고.)
+
+---
+
+## 8. 트러블슈팅
 
 ### 7.1 Alpine 컨테이너에서 ONNX 런타임 부팅 실패 — #58 → #63
 
@@ -92,7 +115,7 @@ ML 매처를 NestJS 안에 넣자, 배포 환경(alpine 기반 이미지)에서 
 
 ---
 
-## 8. 대안 / 향후 과제
+## 9. 대안 / 향후 과제
 
 - **한국어 성능** 이 중요해지면 `multilingual-e5-small` 등으로 교체 (인터페이스는 이미 분리)
 - **점수식 가중치** A/B 테스트 기반 튜닝
